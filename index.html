@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form>
+
+        <div class="main-container">
+
+            <!-- Heading -->
+
+            <div class="header">
+
+                <img src="images/change.png" alt="Currency Icon">
+
+                <h1>
+                    Currency Converter
+
+                    <div class="tagline">
+
+                        <ul>
+                            <li>Calculate</li>
+                            <li>Convert</li>
+                            <li>Compare</li>
+                        </ul>
+
+                    </div>
+
+                </h1>
+
+            </div>
+
+            <!-- Currency Converter -->
+
+            <div class="converter-container">
+
+                <!-- From Currency -->
+
+                <div class="from-box">
+
+                    <p>Send</p>
+
+                    <input
+                        type="text"
+                        class="amount-input">
+
+                    <select name="selectfrom">
+
+                    </select>
+
+                    <img
+                        src="https://flagsapi.com/US/flat/64.png"
+                        alt="From Flag">
+
+                </div>
+
+                <!-- Swap -->
+
+                <img
+                    src="images/convert.png"
+                    alt="Swap Currency"
+                    class="swap-icon">
+
+                <!-- To Currency -->
+
+                <div class="to-box">
+
+                    <p>Receive</p>
+
+                    <input
+                        type="text"
+                        class="result-input"
+                        readonly>
+
+                    <select name="selectto">
+
+                    </select>
+
+                    <img
+                        src="https://flagsapi.com/IN/flat/64.png"
+                        alt="To Flag">
+
+                </div>
+
+                <!-- Convert Button -->
+
+                <button class="convert-btn">
+
+                    Convert
+
+                </button>
+
+            </div>
+
+            <!-- Result -->
+
+            <div class="result-container">
+
+                <div class="result-box">
+
+                    <p>Conversion Result</p>
+
+                    <h1 class="conversion-result">
+
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </form>
+
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
